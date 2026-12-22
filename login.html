@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#000000"><title>ROLLY TV — Watch Premium Films — Login</title>
+<style>
+:root{--bg:#000;--panel:#111;--text:#fff;--muted:#a0a0a0;--red:#e50914;--gold:#ffd700;--green:#00d084;--line:#292929;font-family:Inter,Arial,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);min-height:100vh;padding-bottom:80px}
+header{height:56px;position:sticky;top:0;background:#000;border-bottom:1px solid var(--line);display:flex;align-items:center;padding:0 18px;gap:12px;z-index:4}
+.brand{font-weight:800;letter-spacing:1px}.dot{color:var(--red)}main{max-width:720px;margin:auto;padding:24px 18px 100px}
+h1{font-size:25px;margin:12px 0}p{color:var(--muted);line-height:1.55}.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;margin:16px 0}
+button,.button{border:0;border-radius:10px;background:var(--red);color:#fff;padding:12px 16px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block}
+.secondary{background:#222}input,textarea,select{width:100%;background:#111;color:#fff;border:1px solid #333;border-radius:10px;padding:12px;margin:7px 0 14px}
+.bottom{position:fixed;bottom:0;left:0;right:0;height:64px;background:#080808;border-top:1px solid #222;display:flex;justify-content:space-around;z-index:5}
+.bottom a{color:#888;text-decoration:none;font-size:12px;display:flex;align-items:center;flex-direction:column;justify-content:center;gap:4px;min-width:60px}.bottom svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8}.bottom a.active{color:var(--green)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}.tile{background:#151515;border-radius:12px;padding:16px;min-height:95px}.notice{border-left:3px solid var(--gold);padding:12px;background:#181818}footer{padding:20px;color:#777;font-size:12px}a{color:#ddd}
+</style></head><body><header><span class="brand">ROLLY<span class="dot">.</span></span><span style="color:#999">Rolly Tv</span></header>
+<main><h1>Login</h1><p>ROLLY TV — Watch Premium Films. Connected services and live data are enabled after environment setup and deployment.</p>
+<div class="panel"><h2>Welcome to Login</h2><p>This page is part of the ROLLY multi-site ecosystem. Configure the Supabase project and publish the repository to activate authenticated data and media workflows.</p>
+<div class="grid"><div class="tile"><strong>Account</strong><p>Google or email sign-in</p><a href="login.html">Sign in</a></div><div class="tile"><strong>Content</strong><p>Browse and manage content</p><a href="home.html">Open content</a></div></div></div>
+<form id="pageForm" class="panel"><label>Search / title</label><input name="query" placeholder="Enter title or search term"><label>Details</label><textarea name="details" rows="3" placeholder="Details"></textarea><button type="submit">Continue</button></form>
+<div class="notice">No sample movies, fake accounts, or payment confirmations are included. Server-side verification is required.</div>
+<p><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="cookies.html">Cookies</a> · <a href="refund-policy.html">Refunds</a> · <a href="support.html">Support</a></p></main><nav class="bottom"><a data-page="home" href="home.html"><svg viewBox="0 0 24 24"><path d="M3 10 12 3l9 7v10h-6v-6H9v6H3z"/></svg>Home</a><a data-page="premium" href="premium.html"><svg viewBox="0 0 24 24"><path d="m12 2 3 7 7 1-5 5 1 7-6-4-6 4 1-7-5-5 7-1z"/></svg>Premium</a><a data-page="myrolly" href="myrolly.html"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4zM8 8h8M8 12h8M8 16h5"/></svg>My Rolly</a><a data-page="search" href="search.html"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg>Search</a></nav><footer>ROLLY · Secure configuration required · <a href="index.html">Home</a></footer>
+<script>document.getElementById('pageForm')?.addEventListener('submit',e=>{e.preventDefault();alert('Connect this form to the configured Rolly API endpoint before production use.')});</script>
+<script type="module" src="js/bootstrap.js"></script></body></html>
